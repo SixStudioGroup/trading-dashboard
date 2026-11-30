@@ -3,8 +3,8 @@
   "source": "Yahoo Finance chart endpoint via GitHub Action",
   "mode": "delayed",
   "dataClass": "delayed-unlicensed",
-  "lastUpdated": "2026-11-30T19:36:22.348Z",
-  "lastUpdatedSydney": "01/12/2026 06:36 AEDT",
+  "lastUpdated": "2026-11-30T22:50:58.398Z",
+  "lastUpdatedSydney": "01/12/2026 09:50 AEDT",
   "sydneyTimezone": "AEDT",
   "asxSessionOpen": false,
   "asxHoliday": null,
@@ -103,9 +103,14 @@
     "APA",
     "AGL"
   ],
-  "fetchErrors": [],
+  "fetchErrors": [
+    {
+      "symbol": "MFG",
+      "message": "MFG: insufficient provider history"
+    }
+  ],
   "marketRegimes": {
-    "Constructive": 45,
+    "Constructive": 44,
     "Mixed": 15,
     "Defensive": 5
   },
@@ -325,30 +330,6 @@
       "currency": "AUD",
       "signalState": "Volume Spike",
       "riskState": "Review"
-    },
-    {
-      "symbol": "MFG",
-      "name": "Magellan Financial Group",
-      "exchange": "ASX",
-      "sector": "Financials",
-      "price": 7.79,
-      "change1d": -0.89,
-      "change5d": 6.13,
-      "change5dPartial": false,
-      "relativeVolume": 0.81,
-      "lastBarDate": "2026-10-30",
-      "ma20": 8.131,
-      "ma50": 8.522,
-      "ma200": null,
-      "atr14": 0.273,
-      "high20": 8.64,
-      "low20": 7.26,
-      "trend": "Unknown",
-      "marketRegime": "Constructive",
-      "region": "Australia",
-      "currency": "AUD",
-      "signalState": "No Action",
-      "riskState": "Normal"
     },
     {
       "symbol": "BHP",
