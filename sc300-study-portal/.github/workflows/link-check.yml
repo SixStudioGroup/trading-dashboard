@@ -1,0 +1,10 @@
+name: link-check
+on: [push]
+permissions:
+  contents: read
+jobs:
+  node-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node --check content.js && node --check app.js

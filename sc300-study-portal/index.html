@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SC-300 Study Portal</title>
+<script src="display.js"></script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <button id="menuBtn" aria-label="Menu">☰</button>
+  <strong class="brand">SC-300 <span>Study Portal</span></strong>
+  <span id="ctx" class="ctx"></span>
+  <button id="searchBtn" class="ghost">Search <kbd>Ctrl K</kbd></button>
+  <button id="aMinus" class="ghost" aria-label="Smaller text">A−</button>
+  <button id="aPlus" class="ghost" aria-label="Larger text">A+</button>
+  <button id="themeBtn" class="ghost">Theme: Auto</button>
+</header>
+<div class="shell">
+  <nav id="map" aria-label="Study map"></nav>
+  <main>
+    <article id="sheet"></article>
+    <section id="desk">
+      <label for="notes"><strong>Study Desk</strong> <small>notes for this sheet, saved in your browser</small></label>
+      <textarea id="notes" placeholder="Write what you'd need to explain this to someone else…"></textarea>
+    </section>
+  </main>
+</div>
+<div id="palette" hidden>
+  <div class="box"><input id="q" placeholder="Jump to a sheet…" autocomplete="off"><ul id="results"></ul></div>
+</div>
+<script src="content.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
