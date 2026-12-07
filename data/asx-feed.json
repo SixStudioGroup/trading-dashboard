@@ -3,10 +3,10 @@
   "source": "Yahoo Finance chart endpoint via GitHub Action",
   "mode": "delayed",
   "dataClass": "delayed-unlicensed",
-  "lastUpdated": "2026-12-07T20:00:22.028Z",
-  "lastUpdatedSydney": "08/12/2026 07:00 AEDT",
+  "lastUpdated": "2026-12-07T23:11:41.670Z",
+  "lastUpdatedSydney": "08/12/2026 10:11 AEDT",
   "sydneyTimezone": "AEDT",
-  "asxSessionOpen": false,
+  "asxSessionOpen": true,
   "asxHoliday": null,
   "asxHolidays": [
     "2026-01-01",
